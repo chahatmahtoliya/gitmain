@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0054a3",
+                        "accent": "#ff9900",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Poppins"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .hero-blur {
+            backdrop-filter: blur(8px);
+            background-color: rgba(15, 25, 35, 0.4);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark antialiased">
+    <!-- Background Image Layer -->
+    <div class="fixed inset-0 z-0">
+        <img alt="Modern school campus with students" class="w-full h-full object-cover"
+            data-alt="Modern sunlit school corridor with happy students"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtPcNK3g64yTMuXLjTyYjCr5PeqLHK9u2dtW7xsirhzCu2ewwfNwuGaRKUlsRLuiH8s1boTW0pkjam8lItM_PSGQd9LP4isx9pj0Cxq88hI6ioOsWHZU90k6yeBtXnir_aisUJYhgB7e_JgJaX6Gj4gfOEtI2a_XQWUiyMwyA4dsJrvULdhimgE441Vi1IIMosdsUJqcOkr8Ko0RKNjuohFGFUs-k2jZb3XYfH9C4L0R9yWyok_yBzBFqHR2UOGBWJhD3ydU2j-WKc" />
+        <div class="absolute inset-0 hero-blur"></div>
+    </div>
+    <!-- Main Content / Popup Overlay -->
+    <div class="relative z-10 min-h-screen flex items-center justify-center p-4 @container">
+        <!-- The "Popup" Card -->
+        <div
+            class="bg-white/95 backdrop-blur-md dark:bg-slate-900/95 w-full max-w-[380px] md:max-w-3xl rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.3)] overflow-hidden border border-white/20 dark:border-slate-700/50 flex flex-col md:grid md:grid-cols-12 transition-all mx-auto">
+            <!-- Popup Header / Logo Area -->
+            <div
+                class="px-3 pt-3 pb-2 md:pt-4 md:px-4 flex justify-between items-center bg-gradient-to-b from-white/50 to-transparent dark:from-slate-800/50 order-2 md:col-start-6 md:col-span-7 md:row-start-1">
+                <div class="flex items-center gap-3">
+                    <div class="text-primary">
+                        <img src="euro-logo.webp" alt="EuroSchool Logo" class="h-12 w-auto" />
+                    </div>
+                </div>
+                <div
+                    class="bg-red-50 text-red-600 px-2.5 py-1 rounded-full text-[10px] font-normal flex items-center gap-1 uppercase tracking-widest border border-red-100 shadow-sm">
+                    <span class="material-symbols-outlined text-[12px]">timer</span>
+                    Closing Soon
+                </div>
+            </div>
+            <!-- Visual Content (Hero within popup) -->
+            <div
+                class="px-3 pt-3 mb-3 md:p-4 md:pr-0 md:mb-4 order-1 md:col-start-1 md:col-span-5 md:row-start-1 md:row-span-2 flex">
+                <div
+                    class="w-full h-48 md:h-full min-h-[200px] rounded-xl overflow-hidden relative shadow-[0_4px_20px_rgba(0,0,0,0.1)] group flex-1">
+                    <img alt="Happy primary school students in a classroom"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        data-alt="Happy primary school students in a modern digital classroom"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdnGY8s8vqb88SlW_CNER5aeBW5aU9yP_Bftkln02nIg1pcmYdZu6MgpmzdPR4IUuQmi2g8UQa_S3HXYRSet7Ig3Epv8TC-5Is-f5vqjEV6St8g_6lxuYiWbLJFAwkVmLhk-TcbZcpaYvUNeLFxk8JqKr_4D8CKlKbNq-p6v5m2nl2QXeSTTnvnqOq4ugp_2zGfQmwcnRDsfPuzq8DZ9mma6WtjH4a8tI7JOHXXmmv-ygoLTjziELXxgQnMMTi0BNtpaEiBhhEkxEO" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent mix-blend-multiply pointer-events-none">
+                    </div>
+                    <div
+                        class="absolute bottom-3 left-3 bg-white/90 backdrop-blur text-primary text-[10px] font-normal px-2.5 py-1 rounded-md shadow-sm border border-white/50">
+                        AY 2025â€“26
+                    </div>
+                </div>
+            </div>
+            <!-- Text Content -->
+            <div
+                class="px-3 pb-3 md:px-4 md:pb-4 flex-1 order-3 md:col-start-6 md:col-span-7 md:row-start-2 flex flex-col justify-center">
+                <h1 class="text-slate-900 dark:text-slate-50 text-2xl font-normal leading-tight mb-2 tracking-tight">
+                    Where Every Child Finds Their Stage
+                </h1>
+                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                    Admissions are open for <strong class="text-slate-800 dark:text-slate-200">2026–27</strong>.
+                    Give
+                    your child the perfect foundation at India's first Bureau Veritas Certified Safe School.
+                </p>
+                <!-- Benefits List -->
+                <div
+                    class="space-y-2 mb-6 bg-slate-50 dark:bg-slate-800/50 p-3 rounded-lg border border-slate-100 dark:border-slate-700/50">
+                    <div class="flex items-center gap-2.5">
+                        <div
+                            class="flex-shrink-0 size-5 bg-gradient-to-br from-primary to-blue-600 rounded-full flex items-center justify-center text-white shadow-sm">
+                            <span class="material-symbols-outlined text-[12px] font-normal">check</span>
+                        </div>
+                        <p class="text-slate-700 dark:text-slate-300 text-xs font-normal">India's 1st Certified Safe
+                            School</p>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <div
+                            class="flex-shrink-0 size-5 bg-gradient-to-br from-primary to-blue-600 rounded-full flex items-center justify-center text-white shadow-sm">
+                            <span class="material-symbols-outlined text-[12px] font-normal">check</span>
+                        </div>
+                        <p class="text-slate-700 dark:text-slate-300 text-xs font-normal">Digitally Enabled Classrooms
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <div
+                            class="flex-shrink-0 size-5 bg-gradient-to-br from-primary to-blue-600 rounded-full flex items-center justify-center text-white shadow-sm">
+                            <span class="material-symbols-outlined text-[12px] font-normal">check</span>
+                        </div>
+                        <p class="text-slate-700 dark:text-slate-300 text-xs font-normal">Rich Extracurricular
+                            Activities</p>
+                    </div>
+                </div>
+                <!-- CTA Button -->
+                <a class="relative flex items-center justify-center w-full bg-gradient-to-r from-accent to-[#ff7b00] hover:from-[#e68a00] hover:to-[#e66a00] text-white font-normal py-3.5 rounded-xl text-center text-sm uppercase tracking-widest transition-all shadow-lg shadow-accent/30 hover:shadow-accent/50 hover:-translate-y-0.5 active:translate-y-0 overflow-hidden group"
+                    href="#">
+                    <span class="relative z-10 flex items-center gap-2">SCHEDULE CAMPUS VISIT <span
+                            class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span></span>
+                    <div
+                        class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out">
+                    </div>
+                </a>
+                <div class="mt-5 flex justify-center gap-3 items-center">
+                    <div class="flex -space-x-2">
+                        <div
+                            class="size-6 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 shadow-sm relative z-20">
+                            <img alt="Parent thumbnail" class="w-full h-full rounded-full object-cover"
+                                data-alt="Parent profile thumbnail"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-V686JKMUT1H8ggaqbAlDYMTCSTO9xPHN5d4m44cqgmMHnFtPIG7ZvhMhNFGmCdITYwRca22PYBWuAbPoBY-6jVw8Qa4KdhQbJCWvfe7krJkbI35W1mocfyESiKtpJlcQ7DRo4nRhauf3uyqpg5IFnyig2dqK4digZtIN_xRsj2OdnS6VAZ4labEeMFP3bnJTeV-Oh3h7IVtnTeTHmSqErlZRpTtS0t7apNCylfV6LPUWW-tJVfeq1P_PTRv-zY0bT2CQtX8bCfdM" />
+                        </div>
+                        <div
+                            class="size-6 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 shadow-sm relative z-10">
+                            <img alt="Parent thumbnail" class="w-full h-full rounded-full object-cover"
+                                data-alt="Parent profile thumbnail"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9a9-ZPNMmEXH0nwvRMdpQYo7czwIxtAmHrGDT8Tb61mz40XNwCIi5VBkbWuG24vk1aWnPqFsIZd_gJz1e7cxjmhDwmBWtGxxeKwhZlS3YMXLv7II1Lp4rLPMif8TKOIIvqiFuSI4u4AEDx6LFasDmM0-CMiOsGgyecUrKEuHI-j_GX3gk9OKvwBeSqo2311amZ5Xgmi42hAVPmDONhDL78dYEx1bjJ0PtyFU9vxuarEPBUM9MVVSRCOSt55-5YNg3JLNBLSZnJtew" />
+                        </div>
+                        <div
+                            class="size-6 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 shadow-sm relative z-0">
+                            <img alt="Parent thumbnail" class="w-full h-full rounded-full object-cover"
+                                data-alt="Parent profile thumbnail"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDojjwAH7mUq5SEs6fSolBmfGeEHOxJoTk1UW3cuBbp3lDklqoJg87mHDsHkCspZnH_dYiTc1wgUStfC6IVwutiYJ9VeV6o5b9nopiyfDFnWOnEVQh65o-BzvdNgfBY66DfyfEqr0-oc3tMFUfc6T3BdDUge-ORL0nmUElVvnb9DDnvQstJzS_GQ5w2ZqxnXW3dWFYI5mWBoruLJIp9tqeXffPBBlcoWM43kxS0Td7qd8QXL4EsCIonMfm2B2zIpARkdLIXNL_wu1WX" />
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Joined by <span
+                            class="text-slate-800 dark:text-slate-200 font-normal">2,000+</span> parents this week
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Floating Trust Elements -->
+    <div class="fixed bottom-6 right-6 z-20 hidden md:block">
+        <div
+            class="bg-white/90 backdrop-blur dark:bg-slate-900/90 px-4 py-3 rounded-xl shadow-xl flex items-center gap-3 border border-white/20">
+            <div class="size-10 bg-green-500 rounded-full flex items-center justify-center text-white">
+                <span class="material-symbols-outlined">verified</span>
+            </div>
+            <div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-normal uppercase">Official Portal</p>
+                <p class="text-sm text-slate-900 dark:text-slate-100 font-normal">100% Secure Admissions</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
